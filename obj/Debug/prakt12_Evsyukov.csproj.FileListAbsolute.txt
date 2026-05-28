@@ -1,0 +1,7 @@
+C:\Users\305-11\Desktop\prakt12_Evsyukov\prakt12_Evsyukov\bin\Debug\prakt12_Evsyukov.exe.config
+C:\Users\305-11\Desktop\prakt12_Evsyukov\prakt12_Evsyukov\bin\Debug\prakt12_Evsyukov.exe
+C:\Users\305-11\Desktop\prakt12_Evsyukov\prakt12_Evsyukov\bin\Debug\prakt12_Evsyukov.pdb
+C:\Users\305-11\Desktop\prakt12_Evsyukov\prakt12_Evsyukov\obj\Debug\prakt12_Evsyukov.csproj.AssemblyReference.cache
+C:\Users\305-11\Desktop\prakt12_Evsyukov\prakt12_Evsyukov\obj\Debug\prakt12_Evsyukov.csproj.CoreCompileInputs.cache
+C:\Users\305-11\Desktop\prakt12_Evsyukov\prakt12_Evsyukov\obj\Debug\prakt12_Evsyukov.exe
+C:\Users\305-11\Desktop\prakt12_Evsyukov\prakt12_Evsyukov\obj\Debug\prakt12_Evsyukov.pdb
